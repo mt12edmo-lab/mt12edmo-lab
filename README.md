@@ -6,9 +6,10 @@ This account is my personal hands-on lab for experimenting with AI-assisted deve
 
 #### Featured Open-Source Projects
 
-- **[secure-policy-rag-assurance](https://github.com/mt12edmo-lab/secure-policy-rag-assurance)**: Vendor-neutral Python CLI and GitHub Action that evaluates document RAG pipelines for answer quality, pre-retrieval RBAC, OWASP LLM 2026 / MITRE ATLAS security, and optional NYS AI governance controls (`NYS-P24-001`, `LOADinG Act`, FOIL audit logs).
-- **[antigravity-repo-audit](https://github.com/mt12edmo-lab/antigravity-repo-audit)**: Zero-dependency Python CLI and GitHub Action that audits Git repositories for Google Antigravity IDE, CLI, and Remote Agents readiness.
-- **[zero-build-firebase-cms](https://github.com/mt12edmo-lab/zero-build-firebase-cms)**: Hardened, $0/month zero-build static website and Firestore CMS starter (HTML5/CSS3/ES modules on Firebase Spark), complete with a [live demo](https://mt12edmo-lab.github.io/zero-build-firebase-cms/).
+- **[secure-policy-rag-assurance](https://github.com/mt12edmo-lab/secure-policy-rag-assurance)** is a vendor-neutral Python CLI and GitHub Action that evaluates document RAG pipelines for answer quality, pre-retrieval role-based access control, and security risks mapped to OWASP and MITRE ATLAS. It includes optional New York State AI governance checks and FOIL audit logging.
+- **[public-sector-ai-governance-gate](https://github.com/mt12edmo-lab/public-sector-ai-governance-gate)** is a Python compliance-as-code CLI and reusable GitHub Action that checks public-sector AI declarations and evidence references using a sample policy profile mapped to the NIST AI RMF and New York State's AI acceptable-use policy. It generates Markdown and HTML readiness reports.
+- **[antigravity-repo-audit](https://github.com/mt12edmo-lab/antigravity-repo-audit)** is a zero-dependency Python CLI and GitHub Action that audits Git repositories for Google Antigravity IDE, CLI, and Remote Agents readiness.
+- **[zero-build-firebase-cms](https://github.com/mt12edmo-lab/zero-build-firebase-cms)** is a static website and Firestore CMS starter for the Firebase Spark free tier. It uses HTML, CSS, and browser ES modules with no build step and includes a [live demo](https://mt12edmo-lab.github.io/zero-build-firebase-cms/).
 
 #### Connect
 
