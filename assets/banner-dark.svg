@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 240" width="1200" height="240" role="img" aria-label="Mike Edmonds — Practice Leader, AI &amp; Modernization Services at NYSTEC">
+  <defs>
+    <linearGradient id="bg-dark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D1117"/>
+      <stop offset="100%" stop-color="#161B22"/>
+    </linearGradient>
+    <linearGradient id="accent-dark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2DD4BF"/>
+      <stop offset="100%" stop-color="#60A5FA"/>
+    </linearGradient>
+    <pattern id="grid-dark" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#30363D" opacity="0.85"/>
+    </pattern>
+  </defs>
+
+  <!-- Card container -->
+  <rect x="0.5" y="0.5" width="1199" height="239" rx="14" fill="url(#bg-dark)" stroke="#30363D" stroke-width="1"/>
+
+  <!-- Subtle architectural dot-grid on right -->
+  <rect x="780" y="1" width="419" height="238" rx="13" fill="url(#grid-dark)"/>
+
+  <!-- Top accent hairline -->
+  <rect x="48" y="0" width="160" height="4" rx="2" fill="url(#accent-dark)"/>
+
+  <!-- Minimalist geometric node motif on right -->
+  <g stroke="#484F58" stroke-width="1.25" fill="none" opacity="0.65">
+    <line x1="900" y1="68" x2="1010" y2="112"/>
+    <line x1="1010" y1="112" x2="1120" y2="74"/>
+    <line x1="1010" y1="112" x2="1065" y2="178"/>
+    <line x1="900" y1="68" x2="940" y2="168"/>
+    <line x1="940" y1="168" x2="1065" y2="178"/>
+    <line x1="940" y1="168" x2="1010" y2="112"/>
+  </g>
+  <g>
+    <circle cx="900" cy="68" r="5" fill="#2DD4BF" opacity="0.8"/>
+    <circle cx="1010" cy="112" r="6.5" fill="#60A5FA" opacity="0.85"/>
+    <circle cx="1120" cy="74" r="4.5" fill="#8B949E" opacity="0.65"/>
+    <circle cx="940" cy="168" r="4.5" fill="#8B949E" opacity="0.65"/>
+    <circle cx="1065" cy="178" r="5" fill="#2DD4BF" opacity="0.75"/>
+  </g>
+
+  <!-- Eyebrow -->
+  <text x="48" y="56" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="1.6" fill="#2DD4BF">
+    PERSONAL APPLIED AI LAB · ALBANY, NY
+  </text>
+
+  <!-- Name -->
+  <text x="48" y="108" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="42" font-weight="700" letter-spacing="-0.8" fill="#F0F6FC">
+    Mike Edmonds
+  </text>
+
+  <!-- Role -->
+  <text x="48" y="144" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="400" fill="#C9D1D9">
+    Practice Leader, AI &amp; Modernization Services at NYSTEC
+  </text>
+
+  <!-- Divider -->
+  <line x1="48" y1="170" x2="740" y2="170" stroke="#30363D" stroke-width="1"/>
+
+  <!-- Practice focus strip -->
+  <text x="48" y="202" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#8B949E">
+    Applied AI&#160;&#160;·&#160;&#160;Public Sector &amp; Healthcare&#160;&#160;·&#160;&#160;AWS &amp; Azure&#160;&#160;·&#160;&#160;Snowflake&#160;&#160;·&#160;&#160;MuleSoft
+  </text>
+</svg>
