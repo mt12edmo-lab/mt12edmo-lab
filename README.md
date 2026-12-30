@@ -1,13 +1,9 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg">
-  <img alt="Mike Edmonds — Practice Leader, AI &amp; Modernization Services at NYSTEC" src="./assets/banner-light.svg" width="100%">
-</picture>
-
-<p align="left">
-  <a href="https://www.linkedin.com/in/mike-edmonds-64063636/"><img src="https://img.shields.io/badge/LinkedIn-Mike%20Edmonds-0F172A?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://nystec.com"><img src="https://img.shields.io/badge/NYSTEC-AI%20%26%20Modernization-0F766E?style=flat-square" alt="NYSTEC"></a>
-  <img src="https://img.shields.io/badge/Data-Public%20%26%20Synthetic%20Only-334155?style=flat-square" alt="Public and synthetic data only">
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg">
+    <img alt="Mike Edmonds — Practice Leader, AI &amp; Modernization Services at NYSTEC" src="./assets/banner-light.svg" width="100%">
+  </picture>
 </p>
 
 I lead a 30+ person consulting practice at [NYSTEC](https://nystec.com) advising public-sector and healthcare organizations on applied AI, enterprise modernization, cloud architecture (AWS and Azure), data platforms (Snowflake), and enterprise integration (MuleSoft).
@@ -28,11 +24,12 @@ This is my personal lab—open-source reference tools and practical examples for
       <p><strong>01 · Can staff rely on the answers?</strong></p>
       <p>
         <a href="https://github.com/mt12edmo-lab/secure-policy-rag-assurance"><strong>Secure Policy RAG Assurance</strong></a><br>
-        Tests whether a document assistant respects access permissions, cites sources, declines out-of-scope questions, and blocks prompt injections or unredacted PII/PHI. Runs in GitHub Actions with optional NYS governance checks (<code>NYS-P24-001</code>, <code>LOADinG Act</code>).
+        Tests whether a document assistant respects access permissions, cites sources, declines out-of-scope prompts, and blocks prompt injections or unredacted PII/PHI—with optional NYS governance checks (NYS&#8209;P24&#8209;001 and LOADinG Act).
       </p>
       <p>
-        <img src="https://img.shields.io/badge/Python-CLI%20%26%20Action-1E293B?style=flat-square" alt="Python CLI and GitHub Action">
-        <img src="https://img.shields.io/badge/OWASP%20%7C%20ATLAS-Security%20Gate-0F766E?style=flat-square" alt="OWASP and MITRE ATLAS">
+        <img src="https://img.shields.io/badge/Python_CLI-334155?style=flat-square" alt="Python CLI">&nbsp;
+        <img src="https://img.shields.io/badge/GitHub_Action-334155?style=flat-square" alt="GitHub Action">&nbsp;
+        <img src="https://img.shields.io/badge/OWASP_%2F_ATLAS-0F766E?style=flat-square" alt="OWASP and MITRE ATLAS">
       </p>
       <p>
         <a href="https://github.com/mt12edmo-lab/secure-policy-rag-assurance">Repository</a> ·
@@ -43,11 +40,12 @@ This is my personal lab—open-source reference tools and practical examples for
       <p><strong>02 · Are we ready to let more people use it?</strong></p>
       <p>
         <a href="https://github.com/mt12edmo-lab/public-sector-ai-governance-gate"><strong>Public Sector AI Governance Gate</strong></a><br>
-        Evaluates release declarations for human oversight, PII/PHI isolation, model inventory currency, and provider fallback—aligned with NIST AI RMF and NYS policy. Verifies linked evidence files exist and generates a readiness brief for human review.
+        Evaluates release declarations for human oversight, PII/PHI isolation, model inventory currency, and provider fallback—aligned with NIST AI RMF and NYS policy. Verifies linked evidence files and generates a readiness brief.
       </p>
       <p>
-        <img src="https://img.shields.io/badge/GitHub%20Action-Policy%20as%20Code-1E293B?style=flat-square" alt="GitHub Action Policy as Code">
-        <img src="https://img.shields.io/badge/NIST%20AI%20RMF-NYS%20Policy-1D4ED8?style=flat-square" alt="NIST AI RMF and NYS Policy">
+        <img src="https://img.shields.io/badge/Policy_as_Code-334155?style=flat-square" alt="Policy as Code">&nbsp;
+        <img src="https://img.shields.io/badge/GitHub_Action-334155?style=flat-square" alt="GitHub Action">&nbsp;
+        <img src="https://img.shields.io/badge/NIST_AI_RMF-1D4ED8?style=flat-square" alt="NIST AI RMF">
       </p>
       <p>
         <a href="https://github.com/mt12edmo-lab/public-sector-ai-governance-gate">Repository</a> ·
@@ -60,11 +58,11 @@ This is my personal lab—open-source reference tools and practical examples for
       <p><strong>03 · What will it cost as usage grows?</strong></p>
       <p>
         <a href="https://github.com/mt12edmo-lab/ai-finops-unit-economics"><strong>AI FinOps Unit Economics</strong></a><br>
-        Compares inference unit economics across AWS Bedrock, Azure OpenAI, and Google Cloud Vertex AI. Models how tiering, caching, and budget caps affect cost per 1,000 requests—and exports chargeback ledgers and gateway guardrails.
+        Compares inference unit economics across AWS Bedrock, Azure OpenAI, and Vertex AI. Models how tiering, caching, and budget caps affect cost per 1,000 requests—exporting chargeback ledgers and gateway guardrails.
       </p>
       <p>
-        <img src="https://img.shields.io/badge/Multi--Cloud-AWS%20%7C%20Azure%20%7C%20GCP-1E293B?style=flat-square" alt="Multi-Cloud AWS Azure GCP">
-        <img src="https://img.shields.io/badge/OpenTelemetry-Chargeback-0369A1?style=flat-square" alt="OpenTelemetry Chargeback">
+        <img src="https://img.shields.io/badge/AWS_%C2%B7_Azure_%C2%B7_GCP-334155?style=flat-square" alt="AWS, Azure, and GCP">&nbsp;
+        <img src="https://img.shields.io/badge/OpenTelemetry-0369A1?style=flat-square" alt="OpenTelemetry">
       </p>
       <p>
         <a href="https://github.com/mt12edmo-lab/ai-finops-unit-economics">Repository</a> ·
@@ -75,11 +73,11 @@ This is my personal lab—open-source reference tools and practical examples for
       <p><strong>04 · Can teams &amp; AI agents maintain the codebase?</strong></p>
       <p>
         <a href="https://github.com/mt12edmo-lab/antigravity-repo-audit"><strong>Antigravity Repo Audit</strong></a><br>
-        Audits repositories set up for Google Antigravity to catch misconfigured agent rules, oversized files, and missing verification commands. Runs in CI on both Governance Gate and RAG Assurance.
+        Audits repositories set up for Google Antigravity to catch misconfigured agent rules, oversized files, and missing verification commands. Runs continuously in GitHub Actions on both Governance Gate and RAG Assurance.
       </p>
       <p>
-        <img src="https://img.shields.io/badge/Zero--Dependency-Python%20CLI-1E293B?style=flat-square" alt="Zero-Dependency Python CLI">
-        <img src="https://img.shields.io/badge/Google%20Antigravity-CI%20Audit-475569?style=flat-square" alt="Google Antigravity CI Audit">
+        <img src="https://img.shields.io/badge/Zero--Dependency_CLI-334155?style=flat-square" alt="Zero-Dependency CLI">&nbsp;
+        <img src="https://img.shields.io/badge/Google_Antigravity-475569?style=flat-square" alt="Google Antigravity">
       </p>
       <p>
         <a href="https://github.com/mt12edmo-lab/antigravity-repo-audit">Repository</a>
@@ -91,3 +89,7 @@ This is my personal lab—open-source reference tools and practical examples for
 ## More from the lab
 
 - **[Zero-Build Firebase CMS](https://github.com/mt12edmo-lab/zero-build-firebase-cms)** — A hardened, $0/month static site and Firestore CMS starter for small public-sector or nonprofit teams, built without bundlers or npm dependencies. Includes a browser-based demo editor with no sign-in required. ([Live demo](https://mt12edmo-lab.github.io/zero-build-firebase-cms/))
+
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/mike-edmonds-64063636/) · [NYSTEC](https://nystec.com)
