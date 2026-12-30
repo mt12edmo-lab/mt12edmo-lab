@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 132" width="1200" height="132" role="img" aria-label="AI Pilot-to-Production Lifecycle: 01 Trust (RAG Assurance) to 02 Readiness (Governance Gate) to 03 Economics (AI FinOps) to 04 Maintainability (Repo Audit)">
+  <!-- Stage 01 -->
+  <g transform="translate(0, 6)">
+    <rect x="0.5" y="0.5" width="272" height="120" rx="10" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+    <rect x="20" y="1" width="64" height="3.5" rx="1.75" fill="#2DD4BF"/>
+    <text x="20" y="34" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.2" fill="#2DD4BF">01 · TRUST</text>
+    <text x="20" y="64" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#F0F6FC">Answer Quality &amp; Safety</text>
+    <text x="20" y="92" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#8B949E">Secure Policy RAG Assurance</text>
+  </g>
+
+  <!-- Connector 1 -> 2 -->
+  <path d="M279 66 L299 66 M294 61 L299 66 L294 71" stroke="#6E7681" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+
+  <!-- Stage 02 -->
+  <g transform="translate(309, 6)">
+    <rect x="0.5" y="0.5" width="272" height="120" rx="10" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+    <rect x="20" y="1" width="64" height="3.5" rx="1.75" fill="#60A5FA"/>
+    <text x="20" y="34" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.2" fill="#60A5FA">02 · READINESS</text>
+    <text x="20" y="64" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#F0F6FC">Release Governance</text>
+    <text x="20" y="92" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#8B949E">Public Sector AI Governance Gate</text>
+  </g>
+
+  <!-- Connector 2 -> 3 -->
+  <path d="M588 66 L608 66 M603 61 L608 66 L603 71" stroke="#6E7681" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+
+  <!-- Stage 03 -->
+  <g transform="translate(618, 6)">
+    <rect x="0.5" y="0.5" width="272" height="120" rx="10" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+    <rect x="20" y="1" width="64" height="3.5" rx="1.75" fill="#38BDF8"/>
+    <text x="20" y="34" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.2" fill="#38BDF8">03 · ECONOMICS</text>
+    <text x="20" y="64" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#F0F6FC">Cost &amp; Budget Guardrails</text>
+    <text x="20" y="92" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#8B949E">AI FinOps Unit Economics</text>
+  </g>
+
+  <!-- Connector 3 -> 4 -->
+  <path d="M897 66 L917 66 M912 61 L917 66 L912 71" stroke="#6E7681" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+
+  <!-- Stage 04 -->
+  <g transform="translate(927, 6)">
+    <rect x="0.5" y="0.5" width="272" height="120" rx="10" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+    <rect x="20" y="1" width="64" height="3.5" rx="1.75" fill="#94A3B8"/>
+    <text x="20" y="34" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.2" fill="#94A3B8">04 · MAINTAINABILITY</text>
+    <text x="20" y="64" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#F0F6FC">Agent-Ready Hygiene</text>
+    <text x="20" y="92" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#8B949E">Antigravity Repo Audit</text>
+  </g>
+</svg>
